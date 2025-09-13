@@ -1,0 +1,17 @@
+{% extends "nav.html" %}
+
+{% block home %}
+<div class="grid grid-cols-4 gap-12">
+    
+    {% for data in products %}
+    <div>
+        <img src="{{data.img_url}}" alt="">
+        <h2>{{data.name}}</h2>
+        <p>${{data.price}} </p>
+        <p>{{data.description}}</p>
+    </div>
+    {% endfor %}
+    
+</div>
+
+{% endblock  %}
