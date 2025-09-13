@@ -16,12 +16,13 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
-from products.views import view_navbar,view_home
+from products.views import view_navbar,view_home,health_check
 from apiview.views import *
 from rest_framework_simplejwt.views import TokenObtainPairView, TokenRefreshView
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', view_home),
+    path('', health_check),
+    path('home/', view_home),
     path('api/create-product/', CreateApiView.as_view()),
     path('api/get-product/<int:product_id>/', CreateApiView.as_view()),
     path('api/token/', TokenObtainPairView.as_view(), name='token_obtain_pair'),
