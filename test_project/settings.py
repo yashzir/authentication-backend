@@ -77,8 +77,12 @@ WSGI_APPLICATION = 'test_project.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'test_dev_db',  # Name of your PostgreSQL database
+        'USER': 'test_dev_db',    # Username for your PostgreSQL database
+        'PASSWORD': 'wNLTHUXeZalBD6To2obyq8SUQ2nu2IOz', # Password for the user
+        'HOST': 'dpg-d32ht5emcj7s739jl48g-a.singapore-postgres.render.com',              # Or the IP/hostname of your PostgreSQL server
+        'PORT': '5432',                   # Default PostgreSQL port
     }
 }
 
